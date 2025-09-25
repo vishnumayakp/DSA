@@ -1,0 +1,14 @@
+C:\Users\VISHNUMAYA\source\repos\dsaapplication\dsaapplication\obj\Debug\net8.0\dsaapplication.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\VISHNUMAYA\source\repos\dsaapplication\dsaapplication\obj\Debug\net8.0\dsaapplication.AssemblyInfoInputs.cache
+C:\Users\VISHNUMAYA\source\repos\dsaapplication\dsaapplication\obj\Debug\net8.0\dsaapplication.AssemblyInfo.cs
+C:\Users\VISHNUMAYA\source\repos\dsaapplication\dsaapplication\obj\Debug\net8.0\dsaapplication.csproj.CoreCompileInputs.cache
+C:\Users\VISHNUMAYA\source\repos\dsaapplication\dsaapplication\bin\Debug\net8.0\dsaapplication.exe
+C:\Users\VISHNUMAYA\source\repos\dsaapplication\dsaapplication\bin\Debug\net8.0\dsaapplication.deps.json
+C:\Users\VISHNUMAYA\source\repos\dsaapplication\dsaapplication\bin\Debug\net8.0\dsaapplication.runtimeconfig.json
+C:\Users\VISHNUMAYA\source\repos\dsaapplication\dsaapplication\bin\Debug\net8.0\dsaapplication.dll
+C:\Users\VISHNUMAYA\source\repos\dsaapplication\dsaapplication\bin\Debug\net8.0\dsaapplication.pdb
+C:\Users\VISHNUMAYA\source\repos\dsaapplication\dsaapplication\obj\Debug\net8.0\dsaapplication.dll
+C:\Users\VISHNUMAYA\source\repos\dsaapplication\dsaapplication\obj\Debug\net8.0\refint\dsaapplication.dll
+C:\Users\VISHNUMAYA\source\repos\dsaapplication\dsaapplication\obj\Debug\net8.0\dsaapplication.pdb
+C:\Users\VISHNUMAYA\source\repos\dsaapplication\dsaapplication\obj\Debug\net8.0\dsaapplication.genruntimeconfig.cache
+C:\Users\VISHNUMAYA\source\repos\dsaapplication\dsaapplication\obj\Debug\net8.0\ref\dsaapplication.dll
